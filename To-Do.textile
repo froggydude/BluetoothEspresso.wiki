@@ -1,7 +1,7 @@
 h4.  Your basic to-do list  
-    * PID enable the project  
+    * -PID enable the project-  
     * -Debug GUI for temperature output-  
-    * Test the thing out  
+    * Test the thing out(kinda in pieces, not fully yet)  
     * -add voice commands to GUI-  
     * -add a chime when done brewing to GUI(or voice output/visual indicator)-
     * add -disconnect- and serial.close(Arduino) somewhere
