@@ -1,11 +1,13 @@
 h4.  Your basic to-do list  
     * -PID enable the project-  
+    * Tune PID
     * -Debug GUI for temperature output-  
     * Test the thing out(kinda in pieces, not fully yet)  
     * -add voice commands to GUI-  
     * -add a chime when done brewing to GUI(or voice output/visual indicator)-
     * add -disconnect- and serial.close(Arduino) somewhere
     * Wire the bugger up!(schematics page is just a rough outline, the rotary switch shorts the heating element to the motor 
+   * Add recently aquired FPS for security reasons, and possibly favorite recipe retreval
 
 ----
 
